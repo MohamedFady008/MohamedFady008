@@ -1,21 +1,34 @@
-![Mohamed Fady — Co-Founder & CEO at Mo Enterprise](./assets/profile.png)
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/signal-mobile.svg">
+  <img width="100%" src="./assets/signal.svg" alt="Mohamed Fady — Co-Founder and CEO at Mo Enterprise">
+</picture>
 
-I’m a software developer based in Egypt. At [Mo Enterprise](https://mo-enterprise.com/), I work on **TableTop**, a restaurant POS that keeps cashiers and kitchen screens connected over a local network when the internet goes down.
+I’m an **Electronics & Communications Engineering graduate** from Egypt, currently studying **DevOps**. Programming is my hobby. Two of my projects start with a simple movement — tilting your head or moving your hand.
 
-I build cross-platform apps with **Flutter and Dart**, use **Firebase and Node.js** for backend services, and work with **Bluetooth, ESP32 and Arduino** when an app needs to talk to a physical device.
+[LinkedIn](https://www.linkedin.com/in/mohamed-fady-8b4992250/) &nbsp; · &nbsp; [Mo Enterprise](https://mo-enterprise.com/) &nbsp; · &nbsp; [All repositories](https://github.com/MohamedFady008?tab=repositories)
 
-## Selected projects
+## From a smart glove to a mobile build
 
-| Project | What you can explore |
-| --- | --- |
-| [Glovetara](https://github.com/MohamedFady008/glovetara) | How a Flutter app connects to a smart glove over Bluetooth Low Energy, records therapy sessions and lets therapists review progress. |
-| [Waiby](https://github.com/MohamedFady008/waiby) | How players find creators, chat in real time and book gaming sessions, with Stripe Checkout for wallet top-ups. |
-| [GoThrough](https://github.com/MohamedFady008/go_through) | A wheelchair control prototype that combines a Flutter app, an ESP32 that reads head movements and Arduino firmware. |
+[**Glovetara**](https://github.com/MohamedFady008/glovetara) connects a smart glove to a phone over Bluetooth Low Energy. Therapists can record a session and compare it with earlier ones.
 
-## Learning apps
+**How do you build one Flutter app for two platforms?** This is where my DevOps studies meet my hobby. The GitHub Actions workflow runs two jobs in parallel, one for Android and one for iOS.
 
-[Let’s Venture](https://github.com/MohamedFady008/lets-venture) brings stories, games and media together for children. [Skills for Kids](https://github.com/MohamedFady008/Skills-for-kids) focuses on assessments and tracking results for each child.
+[![Glovetara build workflow. Ubuntu produces an Android APK and macOS produces an unsigned iOS IPA.](./assets/builds.svg)](https://github.com/MohamedFady008/glovetara/blob/main/.github/workflows/ios-ipa.yml)
 
-## Get in touch
+[Read the workflow](https://github.com/MohamedFady008/glovetara/blob/main/.github/workflows/ios-ipa.yml) &nbsp; · &nbsp; [See the build history](https://github.com/MohamedFady008/glovetara/actions/workflows/ios-ipa.yml)
 
-For questions about a project, open an issue in its repository. For product or engineering collaborations, [connect with me on LinkedIn](https://www.linkedin.com/in/mohamed-fady-8b4992250/) or [visit Mo Enterprise](https://mo-enterprise.com/).
+## What I build for fun
+
+**[GoThrough](https://github.com/MohamedFady008/go_through) · Head motion as a control input**  
+This wheelchair prototype accepts commands from a phone or a motion sensor. The [ESP32 firmware](https://github.com/MohamedFady008/go_through/blob/main/firmware/esp32_headmotion_mpu6050/esp32_headmotion_mpu6050.ino) reads the motion, while the [Arduino firmware](https://github.com/MohamedFady008/go_through/blob/main/firmware/arduino_uno_hc05_mdds10/arduino_uno_hc05_mdds10.ino) handles motor commands.
+
+**[Waiby](https://github.com/MohamedFady008/waiby) · Gaming with creators**  
+Players can find creators, chat in real time and book private gaming sessions. The project combines a Flutter client with Firebase and Stripe Checkout.
+
+<details>
+<summary><strong>Two learning apps for kids</strong></summary>
+
+- [Let’s Venture](https://github.com/MohamedFady008/lets-venture) brings games, stories and media together in one app.
+- [Skills for Kids](https://github.com/MohamedFady008/Skills-for-kids) keeps separate profiles and tracks assessment results for each child.
+
+</details>

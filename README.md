@@ -1,9 +1,11 @@
+<a href="https://raw.githubusercontent.com/MohamedFady008/MohamedFady008/main/assets/signal.svg" title="View the animated signal">
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/signal-mobile.svg">
-  <img width="100%" src="./assets/signal.svg" alt="Mohamed Fady — Co-Founder and CEO at Mo Enterprise">
+  <source media="(max-width: 600px)" srcset="./assets/signal-mobile.png">
+  <img width="100%" src="./assets/signal.png" alt="Mohamed Fady — Co-Founder and CEO at Mo Enterprise">
 </picture>
+</a>
 
-I’m an **Electronics & Communications Engineering graduate** from Egypt, currently studying **DevOps**. Programming is my hobby. Two of my projects start with a simple movement — tilting your head or moving your hand.
+I’m an **Electronics & Communications Engineering graduate** from Egypt and I’m studying **DevOps**. Programming is my hobby. Two of my projects start with a simple movement — tilting your head or moving your hand.
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-fady-8b4992250/) &nbsp; · &nbsp; [Mo Enterprise](https://mo-enterprise.com/) &nbsp; · &nbsp; [All repositories](https://github.com/MohamedFady008?tab=repositories)
 
@@ -11,9 +13,9 @@ I’m an **Electronics & Communications Engineering graduate** from Egypt, curre
 
 [**Glovetara**](https://github.com/MohamedFady008/glovetara) connects a smart glove to a phone over Bluetooth Low Energy. Therapists can record a session and compare it with earlier ones.
 
-**How do you build one Flutter app for two platforms?** This is where my DevOps studies meet my hobby. The GitHub Actions workflow runs two jobs in parallel, one for Android and one for iOS.
+**How do you build one Flutter app for two platforms?** Glovetara’s GitHub Actions workflow runs two jobs in parallel, one for Android and one for iOS.
 
-[![Glovetara build workflow. Ubuntu produces an Android APK and macOS produces an unsigned iOS IPA.](./assets/builds.svg)](https://github.com/MohamedFady008/glovetara/blob/main/.github/workflows/ios-ipa.yml)
+[![Glovetara build workflow. Ubuntu produces an Android APK and macOS produces an unsigned iOS IPA.](./assets/builds.png)](https://github.com/MohamedFady008/glovetara/blob/main/.github/workflows/ios-ipa.yml)
 
 [Read the workflow](https://github.com/MohamedFady008/glovetara/blob/main/.github/workflows/ios-ipa.yml) &nbsp; · &nbsp; [See the build history](https://github.com/MohamedFady008/glovetara/actions/workflows/ios-ipa.yml)
 
